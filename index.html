@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form>
+    <h1>Ingresa el primer numero</h1>
+    <input type="text" id="n1" placeholder="Número 1"><br><br>
+    <h1>Ingresa el segundo numero</h1>
+    <input type="text" id="n2" placeholder="Número 2"><br><br>
+
+    <button type="button" onclick="suma()">Suma</button>
+    <button type="button" onclick="resta()">Resta</button>
+    <button type="button" onclick="division()">División</button>
+    <button type="button" onclick="exponente()">Exponente</button>
+</form>
+
+<p id="res"></p>
+
+<script>
+function getValores() {
+    var a = Number(document.getElementById("n1").value);
+    var b = Number(document.getElementById("n2").value);
+    return [a, b];
+}
+
+function suma() {
+    var v = getValores();
+    document.getElementById("res").innerHTML = "Suma: " + (v[0] + v[1]);
+}
+
+function resta() {
+    var v = getValores();
+    document.getElementById("res").innerHTML = "Resta: " + (v[0] - v[1]);
+}
+
+function division() {
+    var v = getValores();
+    document.getElementById("res").innerHTML = "División: " + (v[0] / v[1]);
+}
+
+function exponente() {
+    var v = getValores();
+    document.getElementById("res").innerHTML = "Exponente: " + (v[0] ** v[1]);
+}
+</script>
+
+</body>
+</html>
